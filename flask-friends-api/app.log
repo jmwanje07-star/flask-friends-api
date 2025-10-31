@@ -5,3 +5,42 @@
  * Running on http://192.168.1.225:5000
 2025-10-31 18:51:15,120 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
 2025-10-31 18:51:15,143 - werkzeug - INFO -  * Restarting with stat
+2025-10-31 18:51:16,836 - __main__ - INFO - Starting Flask application...
+2025-10-31 18:51:16,848 - werkzeug - WARNING -  * Debugger is active!
+2025-10-31 18:51:16,863 - werkzeug - INFO -  * Debugger PIN: 134-025-607
+2025-10-31 18:53:32,178 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:53:32] "GET / HTTP/1.1" 200 -
+2025-10-31 18:53:32,267 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:53:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-31 18:54:29,072 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:54:29,072 - __main__ - INFO - Fetched page 1 with 5 records
+2025-10-31 18:54:29,127 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:54:29] "GET /characters?page=1&per_page=5 HTTP/1.1" 200 -
+2025-10-31 18:54:31,218 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:54:31,218 - __main__ - INFO - Search found 1 results for first_name='Phoebe', last_name=''
+2025-10-31 18:54:31,234 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:54:31] "GET /characters/search?first_name=Phoebe HTTP/1.1" 200 -
+2025-10-31 18:54:33,299 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:54:33,315 - __main__ - INFO - Search found 7 results for first_name='', last_name='Geller'
+2025-10-31 18:54:33,323 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:54:33] "GET /characters/search?last_name=Geller HTTP/1.1" 200 -
+2025-10-31 18:54:35,398 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:54:35,473 - __main__ - INFO - Backup created: backups/friends_data_backup_20251031_185435.csv
+2025-10-31 18:54:35,473 - __main__ - ERROR - Error writing CSV: [Errno 13] Permission denied: 'friends_data.csv'
+2025-10-31 18:54:35,487 - __main__ - ERROR - Unexpected error: [Errno 13] Permission denied: 'friends_data.csv'
+2025-10-31 18:54:35,488 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:54:35] "[35m[1mPOST /characters HTTP/1.1[0m" 500 -
+2025-10-31 18:54:37,551 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:54:37,553 - __main__ - WARNING - Character not found: 99999
+2025-10-31 18:54:37,553 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:54:37] "[33mGET /characters/99999 HTTP/1.1[0m" 404 -
+2025-10-31 18:54:39,593 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:54:39,593 - __main__ - WARNING - POST request with no data
+2025-10-31 18:54:39,600 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:54:39] "[31m[1mPOST /characters HTTP/1.1[0m" 400 -
+2025-10-31 18:54:41,632 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:54:41,632 - __main__ - INFO - Fetched page 2 with 5 records
+2025-10-31 18:54:41,645 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:54:41] "GET /characters?page=2&per_page=5 HTTP/1.1" 200 -
+2025-10-31 18:55:23,626 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:55:23,626 - __main__ - INFO - Fetched page 1 with 10 records
+2025-10-31 18:55:23,632 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:55:23] "GET /characters?page=1 HTTP/1.1" 200 -
+2025-10-31 18:56:57,395 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:56:57,395 - __main__ - INFO - Search found 1 results for first_name='Phoebe', last_name=''
+2025-10-31 18:56:57,402 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:56:57] "GET /characters/search?first_name=Phoebe HTTP/1.1" 200 -
+2025-10-31 18:58:09,470 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:58:09] "[33mGET /characters//u003Cid/u003E HTTP/1.1[0m" 404 -
+2025-10-31 18:58:20,501 - __main__ - INFO - Successfully read CSV with 50 records
+2025-10-31 18:58:20,501 - __main__ - INFO - Fetched page 1 with 10 records
+2025-10-31 18:58:20,509 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:58:20] "GET /characters HTTP/1.1" 200 -
+2025-10-31 18:58:31,213 - werkzeug - INFO - 127.0.0.1 - - [31/Oct/2025 18:58:31] "[33mGET /characters//u003Cid/u003E HTTP/1.1[0m" 404 -
